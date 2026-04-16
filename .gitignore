@@ -1,0 +1,9 @@
+target/
+
+### IntelliJ IDEA ###
+.idea
+.mvn
+*.iml
+
+### Mac OS ###
+.DS_Store
