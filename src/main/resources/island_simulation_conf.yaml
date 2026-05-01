@@ -1,0 +1,6 @@
+width: 10
+height: 10
+#in seconds
+plant_rebirth_frequency: 5
+#in seconds
+displaying_statistics_frequency: 2

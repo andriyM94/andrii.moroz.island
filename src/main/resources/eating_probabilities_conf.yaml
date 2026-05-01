@@ -1,0 +1,60 @@
+wolf:
+  horse: 10
+  deer: 15
+  rabbit: 60
+  mouse: 80
+  goat: 60
+  sheep: 70
+  boar: 15
+  buffalo: 10
+  duck: 40
+boa:
+  fox: 15
+  rabbit: 20
+  mouse: 40
+  duck: 10
+fox:
+  rabbit: 70
+  mouse: 90
+  duck: 60
+  caterpillar: 40
+bear:
+  boa: 80
+  horse: 40
+  deer: 80
+  rabbit: 80
+  mouse: 90
+  goat: 70
+  sheep: 70
+  boar: 50
+  buffalo: 20
+  duck: 10
+eagle:
+  fox: 10
+  rabbit: 90
+  mouse: 90
+  duck: 80
+horse:
+  clover: 100
+deer:
+  clover: 100
+rabbit:
+  clover: 100
+mouse:
+  caterpillar: 90
+  clover: 100
+goat:
+  clover: 100
+sheep:
+  clover: 100
+boar:
+  mouse: 50
+  caterpillar: 90
+  clover: 100
+buffalo:
+  clover: 100
+duck:
+  caterpillar: 90
+  clover: 100
+caterpillar:
+  clover: 100
